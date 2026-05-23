@@ -1,7 +1,3 @@
-import 'package:provider/provider.dart';
-import 'package:transit_finder/constants/size_config.dart';
-import 'package:transit_finder/home_screen.dart';
-
 import './index.dart';
 
 void main() {
