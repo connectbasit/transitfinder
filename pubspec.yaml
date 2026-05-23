@@ -1,0 +1,91 @@
+name: transit_finder
+description: "A new Flutter project."
+
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.2
+  provider: ^6.1.5+1
+  hive_ce: ^2.19.3
+  hive_ce_flutter: ^2.3.4
+  flutter_provider: ^2.1.0
+  build_runner: ^2.15.0
+  json_annotation: ^4.12.0
+  freezed: ^3.2.5
+  freezed_annotation: ^3.1.0
+  iconsax: ^0.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/fonts/
+
+  fonts:
+    - family: Chopin
+      fonts:
+        - asset: assets/fonts/Chopin-Extra-Light.otf
+          weight: 100
+        - asset: assets/fonts/Chopin-Extra-Light-Italic.otf
+          weight: 100
+          style: italic
+        - asset: assets/fonts/Chopin-Light.otf
+          weight: 200
+        - asset: assets/fonts/Chopin-Light-Italic.otf
+          weight: 200
+          style: italic
+        - asset: assets/fonts/Chopin-Regular.otf
+          weight: 400
+        - asset: assets/fonts/Chopin-Regular-Italic.otf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/Chopin-Medium.otf
+          weight: 500
+        - asset: assets/fonts/Chopin-Medium-Italic.otf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Chopin-Bold.otf
+          weight: 600
+        - asset: assets/fonts/Chopin-Bold-Italic.otf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/Chopin-Semi-Bold.otf
+          weight: 700
+        - asset: assets/fonts/Chopin-Semi-Bold-Italic.otf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/Chopin-Extra-Bold.otf
+          weight: 800
+        - asset: assets/fonts/Chopin-Black.otf
+          weight: 900
+        - asset: assets/fonts/Chopin-Black-Italic.otf
+          weight: 900
+          style: italic
+
+
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
